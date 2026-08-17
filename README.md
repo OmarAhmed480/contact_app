@@ -1,16 +1,33 @@
-# contact_app
+# 📇 Contact App
 
-A new Flutter project.
+A simple **Flutter Contact Management App** that allows users to easily create and manage their contacts with a clean and user-friendly interface.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+* 👤 Add contacts
+* ✏️ Edit and delete contacts
+* 🖼️ Pick contact images
+* ✅ Input validation
+* ♻️ Reusable Flutter widgets
+* 📱 Clean and responsive UI
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Technologies
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* 💙 Flutter
+* 🎯 Dart
+* 🎨 Material Design
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🚀 Getting Started
+
+```bash
+flutter pub get
+flutter run
+```
+
+## 🎯 Project Goal
+
+This project was built to practice **Flutter UI development, form validation, image picking, reusable widgets, and contact data management**.
+
+## 👨‍💻 Developer
+
+**Omar Ahmed** — Flutter Developer
